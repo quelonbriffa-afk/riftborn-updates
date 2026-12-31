@@ -16,7 +16,6 @@ You join an open match with whoever is online. If there is none, the game opens 
 - You need Windows 10 or 11 (64-bit), a DirectX 12 graphics card and about 4 GB of free space.
 - The match runs on one player's PC. If that player leaves, the match ends for everybody.
 - When a new version is out, an **UPDATE** button appears in the menu. It downloads only what changed. Everybody in a match needs the same version.
-- The end of match voice uses strong language. You can switch it off in the settings.
 - To remove the game, use Windows Settings > Apps > Riftborn.
 
 The other files on the releases page are pieces of the game. The setup and the UPDATE button fetch them by themselves.
